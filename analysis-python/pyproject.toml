@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thermal-codec"
+version = "1.0.0"
+description = "Analysis and experiment toolkit for semantics-aware compression of 16-bit thermal imagery"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "matplotlib>=3.9",
+    "pillow>=10.4",
+    "imageio>=2.37",
+    "imagecodecs>=2024.12.30",
+    "scikit-image>=0.24",
+    "scikit-learn>=1.6",
+    "opencv-python>=4.10",
+    "pandas>=2.3",
+    "plotly>=6.4",
+    "PyTurboJPEG>=1.7",
+    "kagglehub>=0.3.6",
+]
+
+[project.optional-dependencies]
+# Stable Diffusion inpainting baseline (thermal_codec.experiments.neural_inpainting)
+neural = ["torch>=2.8", "diffusers>=0.35"]
+
+[tool.setuptools.packages.find]
+include = ["thermal_codec*"]

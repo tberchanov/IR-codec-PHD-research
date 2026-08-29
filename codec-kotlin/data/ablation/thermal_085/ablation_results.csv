@@ -1,0 +1,8 @@
+tag,transferToDifferenceSpaces,lCorrection,adaptiveQuantization,minisegmentsExclusion,compressionRate,psnr,rmsd,ssim,informative_rmsd,informative_psnr,noninformative_rmsd,noninformative_psnr
+nothing,false,false,false,false,1.6986715196929556,Infinity,0.0,,,,,
+bifurcation,false,false,false,false,2.441100070631958,Infinity,0.0,,,,,
+diff,true,false,false,false,2.57123534428516,Infinity,0.0,,,,,
+lCorrection,true,true,false,false,2.580233668316978,Infinity,0.0,,,,,
+quantization,true,true,true,false,8.351354278832982,44.0019348309825,413.4057969711605,0.9681365390723347,0.0,Infinity,462.52649551103764,43.026733754359576
+exclusion,true,true,true,true,8.939815572652371,9.058906483418173,23095.53248010842,0.15235325970896665,,,,
+exclusion_finalized,true,true,true,false,8.939815572652371,43.81051197144789,422.6177224309744,0.9673022570153903,0.0,Infinity,472.8329779819012,42.83531089482497

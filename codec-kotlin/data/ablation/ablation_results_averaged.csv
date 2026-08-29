@@ -1,0 +1,7 @@
+tag,transferToDifferenceSpaces,lCorrection,adaptiveQuantization,minisegmentsExclusion,compressionRate,psnr,rmsd,ssim,informative_rmsd,informative_psnr,noninformative_rmsd,noninformative_psnr,compressionRate % change,psnr % change,rmsd % change,ssim % change
+nothing,false,false,false,false,1.835,,0.0,,,,,,,,,
+bifurcation,false,false,false,false,2.263,,0.0,,,,,,23.319,,,
+diff,true,false,false,false,2.36,,0.0,,,,,,4.297,,,
+lCorrection,true,true,false,false,2.37,,0.0,,,,,,0.419,,,
+quantization,true,true,true,false,7.661,45.453,390.769,0.97,0.0,,437.006,44.487,223.223,,,
+exclusion_finalized,true,true,true,false,8.111,44.086,526.226,0.97,0.064,118.501,588.565,43.12,5.868,-3.007,34.664,-0.021

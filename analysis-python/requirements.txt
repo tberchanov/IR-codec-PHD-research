@@ -1,0 +1,30 @@
+# Runtime dependencies of the `thermal_codec` package.
+#
+# Derived by static analysis of every import in the package, not from
+# `pip freeze` — the development virtualenv carries ~165 packages, of which
+# these are the ones actually imported.
+#
+# NOTE: the JPEG bindings are `PyTurboJPEG`, NOT the unrelated `turbojpeg`
+# package on PyPI. PyTurboJPEG also needs the native libturbojpeg library
+# (macOS: `brew install jpeg-turbo`, Debian/Ubuntu: `apt install libturbojpeg`).
+
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.9
+pillow>=10.4
+imageio>=2.37
+imagecodecs>=2024.12.30
+scikit-image>=0.24
+scikit-learn>=1.6
+opencv-python>=4.10
+pandas>=2.3
+plotly>=6.4
+PyTurboJPEG>=1.7
+
+# Dataset download (Teledyne FLIR ADAS v2 — not redistributed, see README)
+kagglehub>=0.3.6
+
+# Only needed for the Stable Diffusion inpainting baseline
+# (thermal_codec.experiments.neural_inpainting)
+torch>=2.8
+diffusers>=0.35
